@@ -1,0 +1,6 @@
+@ELMS.WebAPI_HostAddress = http://localhost:5282
+
+GET {{ELMS.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
